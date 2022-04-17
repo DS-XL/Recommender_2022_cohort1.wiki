@@ -8,6 +8,7 @@
   1. crowd-source some user info and transaction data (e.g. repeat what Group 5 did for user info and preference)
   2. find user and transaction dataset with similar data structure and use it for our analysis (e.g. https://www.kaggle.com/datasets/marian447/retail-store-sales-transactions)
   3. completely mock up user and transaction data 
+
 As we can see, accuracy/relevance of data decreases but level of difficulty of data collection also decreases. I'll also leave it up to the teams that work on menu item recommendation to decide what's your preferred approach here. It may be helpful to discuss within and across teams - for example, if all teams choose option 1, each of you will have less work load than an individual team.
 
 We will discuss progress in the next class and I'm looking forward to seeing more updates on this!
